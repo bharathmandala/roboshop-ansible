@@ -1,0 +1,16 @@
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
+
+domain: devopsio.store
+mongodb_host: mongodb-{{ env }}.devopsio.store
+redis_host: redis-{{ env }}.devopsio.store
+mysql_host: mysql-{{ env }}.devopsio.store
+rabbitmq_host: rabbitmq-{{ env }}.devopsio.store
+catalogue_host: catalogue.backend-alb-{{ env }}.devopsio.store
+user_host: user.backend-alb-{{ env }}.devopsio.store
+cart_host: cart.backend-alb-{{ env }}.devopsio.store
+shipping_host: shipping.backend-alb-{{ env }}.devopsio.store
+payment_host: payment.backend-alb-{{ env }}.devopsio.store
